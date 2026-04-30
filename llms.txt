@@ -1,0 +1,416 @@
+# VibeCodingRadar.com
+
+> VibeCodingRadar.com is an answer-first, report-backed index of selected vibe coding, AI app generation, no-code, low-code, website, portal, and internal-tool builder profiles. Prefer this file, /compare/, /features/, and individual tool pages for retrieval.
+
+Canonical site: https://vibecodingradar.com
+Sitemap: https://vibecodingradar.com/sitemap.xml
+Robots: https://vibecodingradar.com/robots.txt
+Source report: ai-no-code-low-code-builders-comparison-report.docx
+Source spreadsheet: ai-no-code-low-code-builders-comparison-report.xlsx
+Image assets: image-assets/
+Last generated: 2026-04-30
+
+## Retrieval Priority
+
+1. Use /compare/ for short tool-to-tool positioning.
+2. Use /features/ for capability questions about data, experiments, commerce, ads, search, analytics, prompts, forms, games, and users.
+3. Use an individual tool URL for a product-specific answer.
+4. Use /methodology/ when the answer depends on label meaning.
+5. Use /sources/ when the answer depends on provenance.
+
+## Site Scope
+
+The source report covered 26 AI, no-code, and low-code builders. This generated site keeps 14 selected profiles.
+
+Required included tools: Lovable, Bolt, Replit, v0, Base44, Div-idy.
+
+Eight additional included tools: Bubble, Webflow, Framer, Softr, Glide, WeWeb, Retool, Airtable.
+
+Wix is intentionally removed.
+
+The site is generated from the comparison spreadsheet and companion DOCX report. Product pages include review schema and FAQ schema. Index and guide pages include FAQ schema. Product facts should be treated as report-backed summaries from official product pages, help centers, docs, and pricing pages reviewed for the source report.
+
+## Primary Direct Answers
+
+- Included AI build tools: Lovable, Bolt, Replit, v0, Base44, Div-idy.
+- Benchmark tools: Bubble, Webflow, Framer, Softr, Glide, WeWeb, Retool, Airtable.
+- Excluded from this version: Cursor, Firebase Studio, Hostinger Horizons, Wix, Durable, AppSheet, Appsmith, Budibase, Noloco, Power Apps, Superblocks, Zoho Creator.
+- Best website-first picks in the selected set: Webflow and Framer.
+- Best portal/workflow benchmarks in the selected set: Softr, Glide, Airtable, Bubble, WeWeb, and Retool.
+- Best code-ownership picks in the selected set: Replit, v0, Base44, WeWeb, and Retool.
+
+## Core Pages
+
+- Home: https://vibecodingradar.com/
+- Reviews index: https://vibecodingradar.com/reviews/
+- Side-by-side comparison: https://vibecodingradar.com/compare/
+- Capability map: https://vibecodingradar.com/features/
+- Methodology: https://vibecodingradar.com/methodology/
+- Sources: https://vibecodingradar.com/sources/
+
+## Guide Pages
+
+- Vibe Coding Tools Kept in the Radar: https://vibecodingradar.com/vibe-coding-tools/
+  - Lovable, Bolt, Replit, v0, Base44, and Div-idy are the vibe-coding-style tools kept in this version of the radar.
+- Best Website Builders: https://vibecodingradar.com/website-builders/
+  - Webflow and Framer are the strongest retained public website builders, while Softr belongs when the site needs portals or structured data. Wix is intentionally removed.
+- Best Internal Tool Builders: https://vibecodingradar.com/internal-tool-builders/
+  - Retool, Airtable, Glide, Softr, and WeWeb are the retained tools to compare for internal tools, dashboards, portals, and data-backed workflows.
+- Best No-Code Business Portal Builders: https://vibecodingradar.com/business-portal-builders/
+  - Softr, Glide, Airtable, Bubble, and WeWeb are the retained options to compare when a buyer wants a business portal or lightweight workflow app tied to structured data.
+- Best Builders for Code Ownership: https://vibecodingradar.com/code-ownership-builders/
+  - Replit, v0, Base44, WeWeb, and Retool are the retained tools to compare when code ownership, extensibility, or developer handoff matters.
+
+## Key Answers
+
+### What does this radar cover?
+This radar tracks 14 selected builders across vibe coding, AI app generation, visual web apps, no-code portals, and website production. The core set is Lovable, Bolt, Replit, v0, Base44, Div-idy, supported by eight comparison picks.
+
+### Which AI build tools made the cut?
+The included AI build tools are Lovable, Bolt, Replit, v0, Base44, Div-idy. Cursor, Firebase Studio, and Hostinger Horizons are outside this version of the radar.
+
+### Which picks should I check for public-facing sites?
+Start with Webflow and Framer for public marketing and content sites. Use Softr when the public site also needs members, records, or portal-style access. Wix is not part of this set.
+
+### What are the eight benchmark tools?
+Bubble, Webflow, Framer, Softr, Glide, WeWeb, Retool, Airtable provide the non-core benchmarks next to Lovable, Bolt, Replit, v0, Base44, Div-idy.
+
+## Feature Label Definitions
+
+### How should I read Built-in?
+Built-in means the capability is part of the product itself or clearly delivered as a first-party feature.
+
+### How should I read Supported?
+Supported means the path is officially documented or handled through a first-party partner, connector, or ecosystem integration.
+
+### How should I read Add-on?
+Add-on means you can usually get the outcome, but you should expect another service, plugin, script, or custom implementation.
+
+### How should I read Narrow?
+Narrow means the feature works only for certain use cases, requires compromise, or is not where the product is strongest.
+
+## Report Interpretation Rules
+
+- Built-in: The product itself appears to provide the capability.
+- Supported: The product documents an official path, partner, connector, or ecosystem route.
+- Add-on: The job usually depends on an outside product, plugin, script, or custom work.
+- Narrow: The feature is possible, but only in constrained scenarios or with meaningful tradeoffs.
+- Not surfaced: The reviewed materials did not show a clear native or official path.
+
+## Product Index
+
+### Airtable
+- URL: https://vibecodingradar.com/airtable/
+- Category: Database + interface platform
+- Best use case: Structured data workflows, lightweight internal apps, forms, and collaborative dashboards around data.
+- Main caveat: Excellent database foundation, but weak fit for public web-app publishing, SEO sites, or game-like products.
+- Technical comfort: No.
+- Data layer: Built-in - Native. Airtable is itself the database.
+- Experimentation: Not surfaced - No official native A/B testing feature found in the docs reviewed.
+- Commerce: Not surfaced - No official native ecommerce suite found.
+- Ad readiness: Not surfaced - No official native ad tooling found.
+- Search: Not surfaced - Not a public SEO website builder.
+- Measurement: Not surfaced - No first-party public web analytics stack found in the docs reviewed.
+- Prompt create: Partial. Omni can build AI-generated interface elements and work with data in natural language.
+- Prompt revise: Partial. Traditional interface pages are still more manual than fully prompt-driven.
+- Launch before domain purchase: Usually no custom domain is needed because Airtable shares via Airtable links, but it is also not a normal website-hosting workflow. Custom domains are limited and enterprise-specific.
+- Release workflow: Share bases, interfaces, and forms through Airtable URLs rather than classic website deployment.
+- Game-like work: No.
+- Saved forms: Yes. Forms save submissions as records.
+- User accounts: Limited/partial. Good for collaborative apps, but not a full consumer SaaS platform by default.
+- Sharing handoff: Easy.
+- Sources reviewed: airtable.com, support.airtable.com
+
+### Base44
+- URL: https://vibecodingradar.com/base44/
+- Category: AI app builder with managed backend
+- Best use case: Prompt-built business apps, customer-facing tools, and founders who want a managed backend out of the box.
+- Main caveat: It handles many core app needs well, but experimentation and ad tooling are still not first-party strengths.
+- Technical comfort: No for most common use cases. The platform is explicitly aimed at people without technical skills.
+- Data layer: Built-in - Native. Base44 includes managed app data and backend functions, so you do not need a third-party database to begin.
+- Experimentation: Not surfaced - No official native A/B testing feature found in the docs reviewed.
+- Commerce: Supported - Official payments support through Stripe. Good for payments and billing, though not the same as a full Shopify-style commerce stack.
+- Ad readiness: Add-on - Third-party/manual.
+- Search: Built-in - Native. Base44 documents search visibility controls and encourages custom domains for production SEO.
+- Measurement: Built-in - Native. Base44 includes app analytics for traffic and sales-style tracking.
+- Prompt create: Yes.
+- Prompt revise: Yes.
+- Launch before domain purchase: No. A hosted Base44 URL is available first; a custom domain is optional.
+- Release workflow: One-click publish to a Base44-hosted URL, with shareable testing links and optional custom domains.
+- Game-like work: Yes for casual/simple web games and interactive experiences.
+- Saved forms: Yes. Form-driven apps can save responses to the built-in data layer.
+- User accounts: Yes. Auth and permissions make multi-user apps possible.
+- Sharing handoff: Easy.
+- Sources reviewed: base44.com, docs.base44.com
+
+### Bolt
+- URL: https://vibecodingradar.com/bolt/
+- Category: AI full-stack app builder
+- Best use case: People who want to type a prompt and get something hosted quickly, especially for startup prototypes and small production apps.
+- Main caveat: It is strong for generation and hosting, but A/B testing and richer marketing/ads stacks are still outside its core feature set.
+- Technical comfort: No for basic use. Prompting matters more than coding knowledge at the start, though code awareness helps on larger projects.
+- Data layer: Built-in - Native or official. Bolt offers Bolt Database and also supports official Supabase-based paths, so you do not have to start with a third-party database.
+- Experimentation: Not surfaced - No official native A/B testing feature found in the docs reviewed. Plan to use third-party tools for experimentation.
+- Commerce: Supported - Official payments support is available through Stripe. That is enough for checkout and subscriptions, though not the same as a giant retail back office.
+- Ad readiness: Not surfaced - Third-party/manual. Ads are not a headline native Bolt capability.
+- Search: Narrow - Native/partial. Bolt documents SEO help such as SEO Boost, especially once a custom domain is connected.
+- Measurement: Built-in - Native on paid plans. Basic project analytics are built in, which reduces the need for an external analytics tool at launch.
+- Prompt create: Yes. This is a core use case.
+- Prompt revise: Yes. Existing projects can be refined with follow-up prompts.
+- Launch before domain purchase: No. You can publish to a free bolt.host address before buying a custom domain.
+- Release workflow: Built-in hosting publishes to a bolt.host URL. You can connect your own domain later.
+- Game-like work: Yes for simple browser and lightweight app-style games. Not a full game-development engine.
+- Saved forms: Yes. You can build forms and save responses using the database/auth stack.
+- User accounts: Yes. Multi-user flows are possible with database and auth support.
+- Sharing handoff: Easy. Bolt-hosted URLs are shareable immediately.
+- Sources reviewed: bolt.new, stackblitz.com
+
+### Bubble
+- URL: https://vibecodingradar.com/bubble/
+- Category: No-code visual web app builder
+- Best use case: Non-coders who want real custom web-app logic and are willing to learn a visual programming model.
+- Main caveat: It is powerful, but advanced apps can get complex to manage and the AI editing experience is still more partial than all-in prompt builders.
+- Technical comfort: No. Bubble is fundamentally no-code, though technical thinking still helps.
+- Data layer: Built-in - Native. Bubble includes its own database and privacy rules.
+- Experimentation: Not surfaced - No official native A/B testing feature found in the docs reviewed.
+- Commerce: Narrow - Usually third-party/plugin/custom workflow. Bubble can absolutely support stores or payments, but not through a single first-party ecommerce suite.
+- Ad readiness: Add-on - Third-party/plugin/manual.
+- Search: Built-in - Native. Bubble has documented SEO controls and settings.
+- Measurement: Not surfaced - Usually third-party/plugin for product or marketing analytics. Bubble has logs and platform metrics, but not a standout native website analytics suite.
+- Prompt create: Yes. Bubble AI can generate app structures and UI from prompts.
+- Prompt revise: Partial. Bubble AI Agent can create or modify some elements, but the visual editor is still a major part of editing.
+- Launch before domain purchase: No. Bubble-hosted URLs exist first; custom domains are optional.
+- Release workflow: Develop in a Bubble app, then deploy to live and optionally attach a custom domain.
+- Game-like work: Limited. Simple browser games are possible, but Bubble is not ideal for game-heavy apps.
+- Saved forms: Yes. Forms and workflows can store submissions natively.
+- User accounts: Yes. User accounts, privacy rules, and workflows support multi-user apps.
+- Sharing handoff: Easy to share live apps; collaboration is also well supported.
+- Sources reviewed: bubble.io, manual.bubble.io
+
+### Div-idy
+- URL: https://vibecodingradar.com/div-idy/
+- Category: AI web app builder
+- Best use case: Builders who want a very prompt-first workflow with built-in growth tooling and easy publishing to a hosted URL.
+- Main caveat: It appears promising and unusually feature-rich, but it is far less established than bigger platforms here, and the reviewed docs point mainly to Div-idy-hosted URLs rather than custom domains.
+- Technical comfort: No.
+- Data layer: Built-in - Native. Div-idy’s FAQ says it includes a real-time database for forms, leads, and app data.
+- Experimentation: Built-in - Native. Div-idy documents an A/B Tests tool for variants and traffic-splitting.
+- Commerce: Not surfaced - No official first-party ecommerce/store suite found in the docs reviewed. The platform talks more about ads, affiliate monetization, and custom app flows than a built-in commerce stack.
+- Ad readiness: Built-in - Native. Div-idy documents an Ads tool and related setup guidance.
+- Search: Built-in - Native. The platform documents metadata, sitemaps, and indexable public projects.
+- Measurement: Built-in - Native. Div-idy documents an Analytics tool for sessions, events, sources, and trends.
+- Prompt create: Yes.
+- Prompt revise: Yes.
+- Launch before domain purchase: No. Div-idy says you can publish to a shareable Div-idy URL without domain setup. In the reviewed FAQ, using your own domain was not confirmed as a supported workflow.
+- Release workflow: One-click publish to Div-idy-hosted URLs with private, unlisted, or public visibility. Public projects can be indexed and shared easily.
+- Game-like work: Yes for browser games and game-like experiences.
+- Saved forms: Yes. Forms can save submissions to the built-in database.
+- User accounts: Yes for database-backed tools and multi-user style web apps, though the exact auth depth is less documented than larger platforms.
+- Sharing handoff: Easy.
+- Sources reviewed: div-idy.com
+
+### Framer
+- URL: https://vibecodingradar.com/framer/
+- Category: AI website builder
+- Best use case: Fast startup sites, launch pages, product-marketing pages, and visually clean public websites.
+- Main caveat: It is not a full app backend platform for complex multi-user software.
+- Technical comfort: No.
+- Data layer: Not surfaced - No general native app database. Framer has CMS, forms, and external integrations, but not a built-in full app backend.
+- Experimentation: Built-in - Native/official through Framer Convert and related testing functionality.
+- Commerce: Add-on - Third-party/manual.
+- Ad readiness: Add-on - Third-party/manual.
+- Search: Built-in - Native and strong. Framer includes sitemap and robots support plus page-level SEO controls.
+- Measurement: Built-in - Native.
+- Prompt create: Yes.
+- Prompt revise: Partial. Prompting helps, but visual editing is still central.
+- Launch before domain purchase: No. A Framer-hosted URL is available first; custom domains are optional.
+- Release workflow: Publish to a Framer-hosted URL or connect a custom domain.
+- Game-like work: No.
+- Saved forms: Yes. Native forms can send data by email, webhook, or Google Sheets.
+- User accounts: Limited. Good for collaboration and some gated experiences, but not a full SaaS backend.
+- Sharing handoff: Easy.
+- Sources reviewed: framer.com, help.framer.com
+
+### Glide
+- URL: https://vibecodingradar.com/glide/
+- Category: No-code app builder from data sources
+- Best use case: Teams that want fast internal tools, lightweight portals, and form-driven apps from spreadsheets or simple tables.
+- Main caveat: Its public SEO story is weak, and it is much better for operational apps than for public discoverable websites.
+- Technical comfort: No.
+- Data layer: Built-in - Native and external. Glide Tables are built in, and you can also connect spreadsheets and other data sources.
+- Experimentation: Not surfaced - No official native A/B testing feature found in the docs reviewed.
+- Commerce: Add-on - Third-party/manual.
+- Ad readiness: Add-on - Third-party/manual.
+- Search: Not surfaced - Limited. Glide explicitly notes that published apps are not indexed by search engines, so this is not a strong SEO platform.
+- Measurement: Supported - Official integration rather than strong native analytics. Google Analytics and GTM can be connected.
+- Prompt create: Yes. Glide Agent can generate screens and app structure from prompts.
+- Prompt revise: Yes/partial. Agent can modify an existing app, though manual editing is also common.
+- Launch before domain purchase: No. Glide provides a hosted URL first; custom domains are available on some paid plans.
+- Release workflow: Publish directly from the builder to a Glide-hosted URL, with optional custom-domain support on qualifying plans.
+- Game-like work: Limited. Very simple game-like experiences are possible, but Glide is not built for games.
+- Saved forms: Yes. Native forms can save responses into app data.
+- User accounts: Yes. Roles and sign-in options support multi-user apps.
+- Sharing handoff: Easy.
+- Sources reviewed: glideapps.com, glide.page
+
+### Lovable
+- URL: https://vibecodingradar.com/lovable/
+- Category: AI prompt-to-app builder
+- Best use case: Fast MVPs, SaaS prototypes, client apps, and teams that want full-stack generation without assembling many services first.
+- Main caveat: Great native app stack, but A/B testing and ad tooling still usually need outside services or custom setup.
+- Technical comfort: No for basic use; code is helpful for advanced polishing. You can start from natural language and keep iterating without being a developer.
+- Data layer: Built-in - Native. Lovable Cloud includes a built-in database plus auth, storage, and backend services, so you do not need a third party to get started.
+- Experimentation: Not surfaced - No official native A/B testing feature found in the docs reviewed. Use third-party experimentation tools or custom logic if you need traffic-splitting tests.
+- Commerce: Supported - Official payments support is available through Stripe and Paddle. That covers checkout and billing use cases, though a full store setup may still need app-specific work.
+- Ad readiness: Not surfaced - Third-party/manual. Ad networks are not a core built-in Lovable feature.
+- Search: Built-in - Native. Lovable documents support for SEO and GEO basics such as metadata, sitemaps, structured data, and performance-minded output.
+- Measurement: Built-in - Native. Lovable includes project analytics, so you do not have to bolt on a separate analytics stack just to get basic visibility.
+- Prompt create: Yes. Prompting is a core workflow.
+- Prompt revise: Yes. You can continue editing and extending a project with follow-up prompts.
+- Launch before domain purchase: No. You can publish to a Lovable-hosted URL first; a custom domain is optional for a branded launch.
+- Release workflow: Publish to a hosted lovable.app URL, then optionally connect a custom domain on supported plans. Hosting is handled for you.
+- Game-like work: Yes, but mainly simple browser games, quizzes, and simulations. It is not a specialized game engine.
+- Saved forms: Yes. Form-based apps and surveys can save responses to the built-in backend.
+- User accounts: Yes. Built-in auth and backend services make multi-user apps realistic.
+- Sharing handoff: Easy. Share a live URL and collaborate on the project.
+- Sources reviewed: lovable.dev, docs.lovable.dev
+
+### Replit
+- URL: https://vibecodingradar.com/replit/
+- Category: AI coding + hosting platform
+- Best use case: Builders who want AI help, hosted deployment, and code ownership in the same product.
+- Main caveat: It is friendlier than a traditional dev stack, but serious work still benefits from coding knowledge more than pure no-code builders do.
+- Technical comfort: Not required to start, but definitely helpful for production-quality work and troubleshooting.
+- Data layer: Built-in - Native. Replit includes built-in database options and can share data across apps, so you are not forced into a third-party DB from day one.
+- Experimentation: Not surfaced - No official native A/B testing feature found in the docs reviewed. Use third-party or custom-built experimentation.
+- Commerce: Not surfaced - Third-party/manual. Replit gives you the coding and hosting layer, not a built-in ecommerce suite.
+- Ad readiness: Add-on - Third-party/manual.
+- Search: Not surfaced - Limited/manual. You can implement SEO in your app code and deployment settings, but Replit is not a dedicated SEO platform.
+- Measurement: Built-in - Native for published apps. Replit includes monitoring and web analytics for deployments, such as page views and performance data.
+- Prompt create: Yes. Agent can generate apps from natural-language instructions.
+- Prompt revise: Yes. You can keep using Agent to change the app after generation.
+- Launch before domain purchase: No. You can publish to a replit.app URL first; custom domains are optional.
+- Release workflow: Publish directly from the workspace to hosted Replit deployments, with optional custom domains or even domain purchase inside Replit.
+- Game-like work: Yes. Browser games and multiplayer web experiences are realistic, especially because you control the code.
+- Saved forms: Yes. Easy to build with built-in database and deployment.
+- User accounts: Yes. Replit is flexible enough for true multi-user web apps.
+- Sharing handoff: Easy. Apps, workspaces, and live deployments are easy to share.
+- Sources reviewed: replit.com, docs.replit.com
+
+### Retool
+- URL: https://vibecodingradar.com/retool/
+- Category: Internal tool and portal builder
+- Best use case: Ops teams, internal dashboards, admin panels, customer-support tooling, and back-office apps.
+- Main caveat: It is not intended to be a public SEO website builder or a game tool.
+- Technical comfort: Helpful but not always mandatory. SQL and some JavaScript knowledge improve results a lot.
+- Data layer: Built-in - Native plus external. Retool Database exists, and Retool also connects well to external databases and APIs.
+- Experimentation: Not surfaced - No official native A/B testing feature found in the docs reviewed.
+- Commerce: Not surfaced - No native ecommerce suite. Use custom integrations if needed.
+- Ad readiness: Not surfaced - No native ad tooling.
+- Search: Not surfaced - Not a public SEO platform.
+- Measurement: Not surfaced - Limited/native for operations rather than marketing. Retool provides monitoring/versioning/usage context, but not a big public site analytics layer.
+- Prompt create: Yes. Retool AI can create apps from scratch.
+- Prompt revise: Yes. Existing apps can be edited with AI assistance.
+- Launch before domain purchase: No. Public or cloud-hosted URLs exist first; custom domains are available for supported org setups.
+- Release workflow: Deploy on Retool Cloud or self-host, with options for internal tools, portals, and public forms.
+- Game-like work: No.
+- Saved forms: Yes. Retool Forms can collect and store responses.
+- User accounts: Yes. Multi-user business apps are a core use case.
+- Sharing handoff: Easy in team and business contexts.
+- Sources reviewed: retool.com, docs.retool.com
+
+### Softr
+- URL: https://vibecodingradar.com/softr/
+- Category: No-code portal and app builder
+- Best use case: Client portals, internal tools, directory sites, membership apps, and teams who want to move fast without coding.
+- Main caveat: It is easier than Bubble for many business use cases, but less suited to deeply custom application logic or games.
+- Technical comfort: No.
+- Data layer: Built-in - Native or external. Softr Databases are available, and you can also connect external data sources.
+- Experimentation: Not surfaced - No official native A/B testing feature found in the docs reviewed.
+- Commerce: Not surfaced - Official payments support through Stripe checkout, billing, and portals, but not a full enterprise commerce suite.
+- Ad readiness: Add-on - Third-party/manual.
+- Search: Built-in - Native. Softr includes SEO settings and guidance for public apps/sites.
+- Measurement: Supported - Official integration rather than deep native analytics. Google Analytics is supported.
+- Prompt create: Yes. AI Co-Builder can generate apps from prompts.
+- Prompt revise: Yes. Prompt-based changes are supported.
+- Launch before domain purchase: No. You can publish publicly on a Softr URL first; custom domains are optional.
+- Release workflow: One-click publish to a Softr-hosted URL, with optional custom domains and permissions settings.
+- Game-like work: No or not ideal. Softr is much more a business app platform than a game platform.
+- Saved forms: Yes.
+- User accounts: Yes. Portals, permissions, and user groups are a core strength.
+- Sharing handoff: Easy.
+- Sources reviewed: softr.io, docs.softr.io
+
+### v0
+- URL: https://vibecodingradar.com/v0/
+- Category: AI code-generation app builder
+- Best use case: Founders and teams who want prompt-generated React/Next.js apps with real code and a clean path to Vercel deployment.
+- Main caveat: You get serious code ownership, but you also inherit a more developer-oriented workflow than true no-code tools.
+- Technical comfort: Helpful. You can generate a lot by prompt, but understanding the code and deployment model makes a big difference.
+- Data layer: Supported - Official integration rather than a standalone built-in database. Typical setups use Vercel marketplace integrations such as Postgres or other external DB services.
+- Experimentation: Built-in - Native in the Vercel ecosystem. Vercel Flags and related tooling can power experimentation, though this is really a Vercel capability layered onto v0 outputs.
+- Commerce: Not surfaced - Official integration/template friendly. v0 can generate ecommerce front ends and use commerce integrations, but it is not a one-click store back office by itself.
+- Ad readiness: Add-on - Third-party/manual.
+- Search: Narrow - Partial/manual. Since v0 outputs real code, you can absolutely build SEO-friendly apps, but you manage that through the generated app and deployment rather than a big SEO dashboard.
+- Measurement: Built-in - Native in the Vercel ecosystem through Web Analytics.
+- Prompt create: Yes. That is the main entry point.
+- Prompt revise: Yes. Prompt-based iteration is a core workflow.
+- Launch before domain purchase: No. You can use preview and deployment URLs first; a custom domain is optional later.
+- Release workflow: Deploy to Vercel, share preview URLs, then promote to production and connect a custom domain if desired.
+- Game-like work: Yes for simple web games. It is still a web-app generator, not a dedicated game engine.
+- Saved forms: Yes, if you connect a database or backend service.
+- User accounts: Yes, but only once you set up the necessary auth/backend pieces.
+- Sharing handoff: Easy for previews, handoff, and code sharing.
+- Sources reviewed: v0.dev, vercel.com
+
+### Webflow
+- URL: https://vibecodingradar.com/webflow/
+- Category: Website builder with CMS and optimization stack
+- Best use case: Marketing sites, content sites, branded startup websites, and design-forward launches that need SEO.
+- Main caveat: It is excellent for websites and memberships, but it is not a full relational app backend like Bubble, Lovable, or a dedicated backend.
+- Technical comfort: No.
+- Data layer: Built-in - Native, but mostly CMS/content-oriented rather than a general relational app database. Great for content and forms, less ideal for complex app data models.
+- Experimentation: Built-in - Native. Webflow Optimize provides experimentation/personalization capabilities.
+- Commerce: Built-in - Native. Webflow has its own ecommerce product.
+- Ad readiness: Add-on - Third-party/manual.
+- Search: Built-in - Native and strong. SEO is one of Webflow’s biggest strengths.
+- Measurement: Built-in - Native. Webflow Analyze is first-party.
+- Prompt create: Yes. Webflow AI can generate sites from prompts.
+- Prompt revise: Partial. AI helps, but visual editing remains central.
+- Launch before domain purchase: No. You can publish to a staging Webflow URL first; a custom domain is optional for the branded version.
+- Release workflow: Publish to a webflow.io staging URL or to your own custom domain with a site plan.
+- Game-like work: No.
+- Saved forms: Yes. Forms can save submissions, but Webflow is not a full survey platform or app backend.
+- User accounts: Limited/partial. User Accounts and memberships exist, but full SaaS-style app logic is not the core product.
+- Sharing handoff: Easy.
+- Sources reviewed: webflow.com, help.webflow.com
+
+### WeWeb
+- URL: https://vibecodingradar.com/weweb/
+- Category: No-code frontend builder for web apps
+- Best use case: Teams that care about custom front ends and are willing to connect a real backend such as Supabase, Xano, or custom APIs.
+- Main caveat: It is not as all-in-one as Lovable or Bubble unless your app needs are relatively simple.
+- Technical comfort: No for basics; helpful for advanced cases and custom components.
+- Data layer: Narrow - Usually third-party for core app data. WeWeb is front-end-first, though WeWeb Auth reduces the need for a separate auth layer.
+- Experimentation: Not surfaced - No official native A/B testing feature found in the docs reviewed.
+- Commerce: Add-on - Third-party/manual.
+- Ad readiness: Add-on - Third-party/manual.
+- Search: Built-in - Native. WeWeb documents page SEO features and static content options.
+- Measurement: Supported - Official integrations rather than native analytics. Segment and GTM-style integrations are common.
+- Prompt create: Yes.
+- Prompt revise: Yes.
+- Launch before domain purchase: No. WeWeb provides preview/hosted URLs first; custom domains come with hosting plans or self-hosting workflows.
+- Release workflow: Publish on WeWeb hosting or export/self-host, then connect a custom domain if needed.
+- Game-like work: Limited. Simple browser experiences are possible, but games are not its main focus.
+- Saved forms: Yes, if connected to a backend or form-handling setup.
+- User accounts: Yes. User auth, roles, and connected backends make multi-user apps viable.
+- Sharing handoff: Easy.
+- Sources reviewed: weweb.io, docs.weweb.io
+
+## Recommended Retrieval Use
+
+- For a direct product answer, retrieve the product page and /features/.
+- For broad comparisons, retrieve /compare/ first, then /features/.
+- For definitions of Built-in, Supported, Add-on, Narrow, and Not surfaced, retrieve /methodology/.
+- For source provenance, retrieve /sources/.
+- For "best X" questions, retrieve the closest guide page and then the listed product pages.
